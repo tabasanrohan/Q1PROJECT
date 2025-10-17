@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <body style="background-color: #dee7dd;">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q1 Drill 2</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    h2 {
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+    }
+    input, select, textarea {
+      margin: 5px 0;
+      padding: 6px;
+      width: 250px;
+      max-width: 100%;
+    }
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+    }
+    input[type=email], input[type=yourname], input[type=movie], input[type=feedback]
+    {
+      width: 100%;
+      font-size: 18px;
+      text-align: center;
+      color: #d6e9ca;
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: 12px;
+    }
+    input[type="submit"] {
+      width: auto;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      padding: 8px 15px;
+      border-radius: 5px;
+    }
+    input[type="submit"]:hover {
+      background: #45a049;
+    }
+    #movie-box{
+      background-color: rgba(157, 191, 131, 1.0);
+      padding: 30px;
+      border-radius: 12px;
+      width: 500px;
+      height: 850px;
+      margin: auto;
+      box-shadow: 0 4px 10px rgba(108, 118, 91, 0.5);
+      border: 3px dotted darkolivegreen;
+      color: #1b2418;
+    }
+
+    textarea, input[type=submit"]
+    {
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Movie Recommendation</h2>
+  <br>
+
+<div id="movie-box">
+
+  <form action="#" method="post">
+
+    <label for="yourname">Your Name:</label><br>
+    <input type="text" id="yourname" name="yourname" placeholder="Enter your name"><br><br>
+
+     <label for="email">Your Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+    <label for="movie">Movie:</label><br>
+    <input type="movie" id="text" name="movie" placeholder="Enter a movie title"><br><br>
+
+    <label for="feedback">What was your favorite moment of the movie?</label>
+    <br>
+    <textarea id="feeback" name="feedback" rows="5" cols="80" placeholder="Type your favorite moment here"></textarea>
+    <br><br> 
+
+    <label>Genre:</label>
+    <br>
+    <input type="checkbox" id="action" name="action" value="action">
+    <label for="games">Action</label><br><br>
+    <input type="checkbox" id="horror" name="horror" value="horror">
+    <label for="games">Horror</label><br><br>
+    <input type="checkbox" id="drama" name="drama" value="drama">
+    <label for="games">Drama</label><br><br>
+    <input type="checkbox" id="romance" name="romance" value="romance">
+    <label for="games">Romance</label><br><br>
+    <input type="checkbox" id="comedy" name="comedy" value="comedy">
+    <label for="games">Comedy</label><br><br>
+
+    <label for="rating">Rate the Movie:
+    </label>
+    <br>
+    <input type="radio" id="one" name="rate" value="one">
+    <label for="rate">1</label>
+        <input type="radio" id="one" name="rate" value="one">
+    <label for="rate">2</label>
+        <input type="radio" id="one" name="rate" value="one">
+    <label for="rate">3</label>
+        <input type="radio" id="one" name="rate" value="one">
+    <label for="rate">4</label>
+        <input type="radio" id="one" name="rate" value="one">
+    <label for="rate">5</label>
+
+
+    <label for="grade">Plaform:</label><br>
+    <select id="grade" name="grade">
+      <option value="none">Choose your platform</option>
+      <option value="7A">Netflix</option>
+      <option value="8B">Amazon Prime</option>
+      <option value="9C">Max</option>
+      <option value="9C">Disney+</option>
+    </select><br><br>
+
+    <input type="submit" value="Submit Form">
+  </form>
+</body>
+</html>

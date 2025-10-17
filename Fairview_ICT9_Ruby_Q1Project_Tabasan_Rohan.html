@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q1 Project</title>
+
+  <style>
+  /* --- top nav only --- */
+  ul.topnav {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #c2c8b8;
+  }
+  ul.topnav li { float: left; }
+  ul.topnav li a {
+    display: block;
+    color: white;
+    text-align: left;
+    padding: 11px 13px;
+    text-decoration: none;
+  }
+  ul.topnav li a:hover { background-color: #1f1f1f; }
+
+    .footer {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      background-color: #1e2019;
+      color: #daddd3;
+      text-align: center;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f6f2;
+      margin: 0;
+      color: #1f2b1f;
+    }
+    .logothingy {
+      background-color: #cfe6cf;         /* light green banner */
+      text-align: center;
+      padding: 24px 10px;
+    }
+    .logothingy img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 3px solid #1e7a52;         /* deep green ring */
+    }
+    .logothingy h1 {
+      margin: 10px 0 4px 0;
+      font-size: 28px;
+    }
+    .logothingy small { color: #2f5f45; }
+
+    .bar {
+      background-color: #8fc39f;         /* section bar (green) */
+      color: white;
+      margin: 28px auto 12px auto;
+      padding: 8px 14px;
+      width: 88%;
+      border-radius: 6px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .aboutme {
+      width: 88%;
+      margin: 0 auto 10px auto;
+      text-align: center;
+    }
+    .aboutme {
+      padding: 8px;
+      line-height: 1.5;
+    }
+
+    .works-row {
+      width: 88%;
+      margin: 10px auto 18px auto;
+    }
+    .work {
+      width: 100%;
+      border: 2px dotted #2f5f45;
+      border-radius: 8px;
+      padding: 8px;
+      margin: 14px auto;
+      text-align: center;
+      background-color: #e9f4ea;
+    }
+    .work img {
+      width: 90%;
+      max-width: 520px;
+      border-radius: 6px;
+    }
+    .work small { color: #406b52; }
+
+
+    .lists {
+      width: 88%;
+      margin: 4px auto 22px auto;
+      background: #d8eadc;
+      border-radius: 8px;
+      padding: 12px;
+      text-align: left;
+    }
+    .lists h3 { margin: 6px 0; }
+    .lists ul, .lists ol, .lists dl { margin-left: 22px; }
+
+
+    form {
+      background-color: #ffffff;
+      border: 2px solid #a7d3b5;
+      border-radius: 8px;
+      padding: 14px;
+      width: 88%;
+      margin: 0 auto 60px auto;
+      text-align: left;
+    }
+    label { font-weight: bold; }
+    input, textarea, select {
+      width: 98%;
+      padding: 6px;
+      margin: 6px 0 12px 0;
+      border-radius: 5px;
+      border: 1px solid #8fb79e;
+    }
+    input[type="radio"], input[type="checkbox"] { width: auto; }
+    input[type="submit"] {
+      width: auto;
+      background-color: #1e7a52;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover { background-color: #185f40; }
+
+  
+    .clearfix { clear: both; }
+  </style>
+</head>
+<body>
+
+  <ul class="topnav">
+    <li><a href="#about">About</a></li>
+    <li><a href="#works">Works</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="clearfix"></div>
+
+
+  <div class="logothingy">
+    <img src="https://i.imgur.com/OWcjEYs.jpeg" id="Meee">
+    <h1>Hello, I'm <span style="color:#1e7a52;">Rohan Tabasan</span></h1>
+    <small>A G9 OBMC Student</small>
+  </div>
+
+
+  <div id="about" class="bar">About Me</div>
+  <div class="aboutme">
+    <p>
+      Hello, I am Rohan Tabasan, a student somewhat passionate about technology, especially in coding.
+      I like creating simple and creative websites. In my free time, I listen to music while editing this.
+    </p>
+  </div>
+
+  <div class="lists">
+    <h3>My Tasks:</h3>
+    <ul>
+      <li>HTML and CSS</li>
+      <li>Basic Forms</li>
+      <li>Simple Page Layouts</li>
+    </ul>
+<br> 
+    <h3>Goals (Ordered List)</h3>
+    <ol>
+      <li>Finish more school projects</li>
+      <li>Practice clean coding</li>
+      <li>Share my work online</li>
+    </ol>
+    <br>
+    <h3>My Likes</h3>
+    <dl>
+      <dt>Hobbies</dt><dd>Listening to music</dd>
+      <dt>Interests</dt><dd>Coding and Math</dd>
+    </dl>
+  </div>
+
+
+  <div id="works" class="bar">My Works</div>
+
+  <div class="works-row">
+
+    <a href="Fairview_ICT9Ruby_Q1Drill1_Tabasan_Rohan" target="_blank">
+    <div class="work">
+      <img src="work1.png" alt="My Personal Slambook">
+      <small>My Personal Slambook</small>
+      <p>✓ HTML &amp; CSS Projects &nbsp; ✓ Personal Blog &nbsp; ✓ School Portfolio</p>
+    </div>
+
+    <div class="work">
+      <img src="work2.png" alt="My Top 3 Best Movie">
+      <small>My Top 3 Best Movie</small>
+      <p>✓ HTML &amp; CSS Projects &nbsp; ✓ HTML Forms &nbsp; ✓ List, Links and Images</p>
+    </div>
+
+    <p class="wrap">
+      More projects on <a href="https://github.com/" target="_blank">my GitHub</a>.
+    </p>
+  </div>
+
+
+  <div id="contact" class="bar">Contact Me</div>
+  <form action="#">
+
+    <div>
+      <label for="name">Your Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Rohan Tabasan">
+    </div>
+
+
+    <div>
+      <label for="email">Your Email:</label>
+      <br>
+      <input type="email" id="email" name="email" placeholder="rohantabsan@gmail.com">
+    </div>
+    <div>
+      <label>How did you find me?</label>
+      <br>
+      <input type="radio" name="how" id="one" value="facebook"><span> Facebook</span><br>
+      <input type="radio" name="how" id="one" value="google"><span> Google</span><br>
+      <input type="radio" name="how" id="one" value="friends"><span> Friends</span><br><br>
+
+      <label>Services Interested In:</label>
+      <br>
+      <input type="checkbox" id="web" value="web"><span>Accountancy</span>
+      <input type="checkbox" id="graphic" value="graphic"><span>Programming</span>
+      <input type="checkbox" id="robotics" value="robotics"><span>Law</span><br><br>
+
+      <label for="rate">Rate my Portfolio:</label>
+      <br>
+      <select id="rate" name="rate">
+        <option>-Select Rating-</option>
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+      </select><br><br>
+    </div>
+
+    <div>
+      <label for="feedback">Any Feedback?</label><br>
+      <textarea id="feedback" name="feedback" rows="4" cols="40" placeholder="feedback here..."></textarea>
+    </div>
+
+    <input type="submit" value="Submit">
+  </form>
+
+  </div>
+
+  <div class="footer">
+    <p>Rohan Michael G. Tabasan</p>
+  </div>
+</body>
+</html>
